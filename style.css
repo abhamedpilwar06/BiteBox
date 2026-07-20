@@ -59,10 +59,11 @@ nav a.active{
 }
 .hero button{
     background-color: red;
-    color: white;
+    color: burlywood;
     border: none;
     padding: 10px 20px;
-    font-size: 10px;
+    padding-top: 10px;
+    font-size: 15px;
     cursor: pointer;
     font-weight:bold;
 }
@@ -76,6 +77,16 @@ nav a.active{
     padding: 50px;
     gap: 40px;
 
+}
+.hero-content h1{
+    color:wheat;
+    font-weight:bold;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.hero-content h2{
+    color:white;
+     font-weight:500;
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 .video-text{
     flex:1;
@@ -94,6 +105,7 @@ nav a.active{
 .video-text p{
     font-size:18px;
     color:#444;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
 }
 /* this is about section */
 .about{

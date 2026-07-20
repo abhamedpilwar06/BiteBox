@@ -3,11 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>login page </title>
+    <title>login page</title>
+    <script src="https://kit.fontawesome.com/34108aded2.js" crossorigin="anonymous"></script>
+     <link rel="icon" href="/images/favicon.ico" type="image/x-icon">
+     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="login.css">
+</head>
 </head>
 <body>
-    <h1>
-        this is login page 
-    </h1>
+    <nav>
+            <div>
+                <!-- logo -->
+                <h2><i class="fa-solid fa-burger"></i>Bite<span style="color: red">Box</span></i></h2>
+                <!-- menu -->
+                 <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="bitedeal.html">Bitedeal</a></li>
+                    <li><a href="cart.html">Cart<i class="fa-solid fa-cart-shopping"></i></a></li>  
+                    <li><a href="login.html">Login<i class="fa-solid fa-arrow-right-from-bracket"></i></a></li>
+                </ul>
+            </div>
+        </nav>
+        <!-- header section completed -->
+
+        <!-- start authetication section -->
+         <section class="auth-container">
+            <div class="auth-box">
+                <h2>Login to bite <span>Box</span></h2>
+                <form>
+                    <input type="email" placeholder="Enter Email" required >
+                    <input type="password" placeholder="Enter password" required >
+                    <button type="Submit"> Login </button>
+                </form>
+                <p><a href="signup.html">Forget password</a></p>
+                <p> Dont have an account <a href="signup.html">Signup</a></p>
+            </div>
+         </section>
 </body>
 </html>
